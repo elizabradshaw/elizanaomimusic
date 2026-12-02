@@ -1114,6 +1114,60 @@ section {
   background: #37b3ed;
 }
 
+/* Keep consultation contact details in the site's original style */
+.consultation .info {
+  padding: 30px;
+  background: #fff;
+  width: 100%;
+  box-shadow: 0 0 24px 0 rgba(0, 0, 0, 0.12);
+}
+
+.consultation-calendar-card {
+  background: #fff;
+  box-shadow: 0 0 24px 0 rgba(0, 0, 0, 0.12);
+}
+
+.consultation .info i {
+  font-size: 20px;
+  color: #149ddd;
+  float: left;
+  width: 44px;
+  height: 44px;
+  background: #dff3fc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50px;
+  transition: all 0.3s ease-in-out;
+}
+
+.consultation .info h4 {
+  padding: 0 0 0 60px;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #050d18;
+}
+
+.consultation .info p {
+  padding: 0 0 10px 60px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #173b6c;
+}
+
+.consultation .info .email p,
+.consultation .info .phone p {
+  padding-top: 5px;
+}
+
+.consultation .info .email:hover i,
+.consultation .info .address:hover i,
+.consultation .info .phone:hover i {
+  background: #149ddd;
+  color: #fff;
+}
+
 @-webkit-keyframes animate-loading {
   0% {
     transform: rotate(0deg);
